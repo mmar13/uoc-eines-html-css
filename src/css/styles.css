@@ -130,16 +130,9 @@ img.logo {
 }
 
 .missatge-btn {
-  padding: 8px 16px;
-  background-color: var(--color-principal);
-  color: var(--color-text-clar);
-  border: none;
-  cursor: pointer;
-  font-weight: 700;
   align-self: flex-end;
   width: auto;
   min-width: 100px;
-  font-size: 20px;
 }
 
 main h1 {
@@ -231,16 +224,25 @@ footer a {
   color: var(--color-principal);
 }
 
-.boto-llegeix-mes {
+.boto-llegeix-mes, .missatge-btn {
+  cursor: pointer;
+  border:none;
   display: inline-block;
   font-size: 23px;
   letter-spacing: 0.08em;
-  color: var(--color-accent);
-  border: 1px solid var(--color-accent);
+  color: var(--color-text-clar);
+  background-color: var(--color-principal);
   padding: 10px 14px;
   text-decoration: none;
   font-weight: 700;
   text-align: center;
+  transition: background-color 0.5s ease-out;
+}
+
+.boto-llegeix-mes:hover, .missatge-btn:hover {
+  background-color: var(--color-hover);
+  color: var(--color-text-clar);
+  transition-duration: 1s;
 }
 
 .columna-targeta-imatge {
@@ -452,7 +454,7 @@ textarea {
     margin-left: auto;
   }
 
-  .boto-llegeix-mes {
+  .boto-llegeix-mes, .missatge-btn {
     font-size: 16px;
     padding: 8px 12px;
   }
@@ -510,10 +512,6 @@ textarea {
   }
 
   .menu-navegacio a {
-    font-size: 16px;
-  }
-
-  .missatge-btn {
     font-size: 16px;
   }
 
