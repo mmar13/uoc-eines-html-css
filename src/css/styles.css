@@ -382,6 +382,24 @@ textarea {
   }
 }
 
+.sobre-blog {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 50px;
+  margin-top: 30px;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.sobre-blog-img {
+  width: 175px;
+  height: 250px;
+  object-fit: cover;
+  clip-path: inset(0 round 140px 140px 0 0); 
+}
+
 /*PC*/
 @media (min-width: 1024px) {
   header {

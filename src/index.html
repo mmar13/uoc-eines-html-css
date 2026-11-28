@@ -15,23 +15,47 @@
     <div class="container">
       <main id="main-content">
         <article>
-          <h1 class="titol-index">
-            Descobreix les millors receptes de la cuina tradicional mallorquina
-          </h1>
           <section>
-            <include src="./src/components/svg-olla.html"></include>
-            <h2>Sobre aquest blog</h2>
-            <p>
-              En aquest blog, publico receptes elaborades i explicades passa a
-              passa amb les indicacions de Maria Pons, la meva mare,
-              organitzades segons categories en
-              <a href="categoria.html">receptes salades</a>, i
-              <a href="categoria2.html">receptes dolces</a>
-            </p>
-            <p>
-              Na maria porta tota una vida cuinant receptes mallorquines, que,
-              de la mateixa manera, va aprendre de la meva àvia.
-            </p>
+            <h1 class="titol-index">
+              Descobreix les millors receptes de la cuina tradicional
+              mallorquina
+            </h1>
+            <div class="sobre-blog">
+              <div>
+                <h2>Sobre aquest blog</h2>
+
+                <p>
+                  En aquest blog, publico receptes elaborades i explicades passa
+                  a passa amb les indicacions de Maria Pons, la meva mare,
+                  organitzades segons categories en
+                  <a href="categoria.html">receptes salades</a>, i
+                  <a href="categoria2.html">receptes dolces</a>
+                </p>
+                <p>
+                  Na maria porta tota una vida cuinant receptes mallorquines,
+                  que, de la mateixa manera, va aprendre de la meva àvia.
+                </p>
+              </div>
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="
+                    ./img/maria.jpeg?as=webp&width=280 1x,
+                    ./img/maria.jpeg?as=webp&width=560 2x
+                  "
+                />
+                <img
+                  class="sobre-blog-img"
+                  src="./img/maria.jpeg?width=280"
+                  srcset="./img/maria.jpeg?width=560 2x"
+                  alt="Na Maria Pons"
+                  class="foto-sobre-blog"
+                  width="280"
+                  height="340"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
           </section>
           <section class="peticio">
             <h2>
@@ -39,6 +63,8 @@
               un missatge amb la teva suggerència:
             </h2>
             <div class="missatge-container">
+                          <include src="./src/components/svg-olla.html"></include>
+
               <form id="message-form" class="missatge-form">
                 <textarea
                   id="message-input"
