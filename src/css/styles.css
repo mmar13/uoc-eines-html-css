@@ -354,7 +354,7 @@ textarea {
   display: block;
   width: 80px;
   height: auto;
-  margin: 0 auto 40px auto; 
+  margin: 0 auto 40px auto;
   color: var(--color-principal);
 }
 
@@ -368,14 +368,14 @@ textarea {
 
 @keyframes pujarVapor {
   0% {
-    transform: translateY(-40px);
+    transform: translateY(4px);
     opacity: 0;
   }
   30% {
     opacity: 1;
   }
   100% {
-    transform: translateY(150px);
+    transform: translateY(-15px);
     opacity: 0;
   }
 }
